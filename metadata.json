@@ -1,0 +1,6 @@
+{
+  "name": "Job Hiring Platform",
+  "description": "Platform rekrutmen terpadu untuk Visitor mencari & melamar pekerjaan, serta Admin mengelola lowongan, kategori divisi, lamaran, dan analisis rekrutmen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
